@@ -1,4 +1,4 @@
-# ALPACA
+#    An NLP study companion
 ![Logo from: World Scholar's Cup](https://i.imgur.com/qzrZlxC.png)
 
 #### 1st Place at _Royal Hackaway 2018_
